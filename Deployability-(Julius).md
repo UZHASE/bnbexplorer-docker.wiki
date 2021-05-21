@@ -11,7 +11,7 @@ There exists a CI/CD pipeline for both the frontend / backend which both include
 * Test results are visible in GitHub Pull Request
 * On success, Travis CI initiates deploy to Heroku
 
-To implement a CI/CD pipeline, we used GitHub as our starting point. Since we use it already for version control and due to its great support for various service integrations, our choice was easy.
+To implement a CI/CD pipeline, we used GitHub as our starting point. Since we use it already for version control and due to its great support for various service integrations, our choice was easy. Since one of our team members was already experienced with Travis CI and it provides all the features we needed, Travis CI was chosen as the build server.
 
 
 For the production environment, Heroku was chosen due to it's free tier plan. To keep the development and production environment as close as possible, the production servers were provisioned based on the Dockerfiles used for the local development. To reflect the microservice structure mentioned aboce, two Heroku instances were configured. One for the frontend, and one for the backend.
