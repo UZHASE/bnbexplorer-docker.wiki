@@ -1,4 +1,4 @@
-Welcome to the documentation of the [BnB Explorer](http://bnbexplorer-frontend.herokuapp.com)
+Welcome to the documentation of the BnB Explorer. Check out [App](http://bnbexplorer-frontend.herokuapp.com)
 
 ## Table of Contents
 1. [Idea and Motivation](https://github.com/UZHASE/bnbexplorer-docker/wiki/Idea-and-motivation-(Copy-from-proposal))
