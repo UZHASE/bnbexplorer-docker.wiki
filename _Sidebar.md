@@ -1,4 +1,5 @@
 ## Table of Contents
+0. [Home](https://github.com/UZHASE/bnbexplorer-docker/wiki)
 1. [Idea and Motivation](https://github.com/UZHASE/bnbexplorer-docker/wiki/Idea-and-motivation-(Copy-from-proposal))
 2. [Design of the Application](https://github.com/UZHASE/bnbexplorer-docker/wiki/Design-of-the-application)
 3. [Source Code Structure](https://github.com/UZHASE/bnbexplorer-docker/wiki/Source-code-structure-(Julius))
