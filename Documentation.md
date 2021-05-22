@@ -1,7 +1,6 @@
 * [REST API Documentation](https://bnbexplorer-backend.herokuapp.com/api/v1/airbnb-explorer/ui)
 * [Backend source code documentation](https://uzhase.github.io)
 * [Frontend source code documentation](https://uzhase.github.io/bnbexplorer-frontend/index.html)
-<a href="http://example.com/" target="_blank">Hello, world!</a>
 
 # Frontend
 - JSDoc (Pascal / Fabian)
