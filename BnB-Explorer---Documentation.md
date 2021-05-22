@@ -1,4 +1,6 @@
 # BnB Explorer Documentation
+Welcome to the documentation of the [BnB Explorer](http://bnbexplorer-frontend.herokuapp.com)
+
 ## Table of Contents
 1. Idea and Motivation
 2. Design of the Application
