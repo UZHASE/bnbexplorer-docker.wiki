@@ -1,4 +1,3 @@
-# BnB Explorer Documentation
 Welcome to the documentation of the [BnB Explorer](http://bnbexplorer-frontend.herokuapp.com)
 
 ## Table of Contents
