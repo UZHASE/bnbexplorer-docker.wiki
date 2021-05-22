@@ -1,6 +1,4 @@
-FS21-ASE
-
-Contributors:\
+**FS21-ASE**\
 [Cristian De Iaco](https://github.com/orgs/UZHASE/people/cdeiac)\
 [Pascal Kiechl](https://github.com/orgs/UZHASE/people/PKiechl)\
 [Fabian Küffer](https://github.com/orgs/UZHASE/people/fabiank0)\
