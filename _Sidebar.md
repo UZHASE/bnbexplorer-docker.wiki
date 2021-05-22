@@ -11,3 +11,4 @@
 9. [Testing and Quality Check](https://github.com/UZHASE/bnbexplorer-docker/wiki/Testing-and-quality-check-(Alle))
 10. [Challenges](https://github.com/UZHASE/bnbexplorer-docker/wiki/Addressing-the-challenges-(presentation)-(Alle))
 11. [Future Work](https://github.com/UZHASE/bnbexplorer-docker/wiki/Future-work-(presentation)-(Alle))
+12. [Local Development Environment](https://github.com/UZHASE/bnbexplorer-docker/wiki/Local-Development-Environment)
