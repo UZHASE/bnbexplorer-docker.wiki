@@ -1,5 +1,5 @@
 * REST API: (https://bnbexplorer-backend.herokuapp.com/api/v1/airbnb-explorer/ui)[https://bnbexplorer-backend.herokuapp.com/api/v1/airbnb-explorer/ui]
-* Backend source code: (https://uzhase.github.io)[https://uzhase.github.io]
+* Backend source code: [https://uzhase.github.io](https://uzhase.github.io)
 * Frontend source code: (https://uzhase.github.io/bnbexplorer-frontend/index.html)[https://uzhase.github.io/bnbexplorer-frontend/index.html]
 
 # Frontend
