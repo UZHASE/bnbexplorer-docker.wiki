@@ -19,6 +19,6 @@ We decided to factor out major business-logic functions out of the components in
 
 Furthermore, we designed our filter components to include "debouncing" of value changes, since adjusting the filtering of the listings results in an API call to the backend. To avoid spamming the backend, API calls only occur once a certain amount of time after the last change has passed.
 
-Since this project asked for a visual approach, a map of New York needs to be shown. We decided to use a library which integrated many Google Maps functionalities into a React-friendly component. Nonetheless, this library lacked support for multiple heatmaps, and we decided to  extend the library to facilitate this particular need.
+Since this project asked for a visual approach, a map of New York and the airbnb listing locations need to be shown. We decided to use a library which integrated many Google Maps functionalities into a React-friendly component. Nonetheless, this library lacked support for multiple heatmaps, and we decided to extend the library to facilitate this particular need.
 
 # Backend (Cristian)
