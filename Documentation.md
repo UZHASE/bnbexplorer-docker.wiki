@@ -3,7 +3,12 @@
 * [Frontend source code documentation](https://uzhase.github.io/bnbexplorer-frontend/index.html)
 
 # Frontend
-- JSDoc (Pascal / Fabian)
+The documentation of the frontend source code was automatically generated using [JSDoc](https://github.com/jsdoc/jsdoc) and [better-docs](https://github.com/SoftwareBrothers/better-docs), an extension for JSDoc that enables various styling options.
+We chose JSDoc for its integrated IDE type support as well as for its clean and simple syntax. The extension better-docs was added to create a more visually appealing documentation.
+We decided to host the documentation using Github pages directly on the repository.
+
+
+
 
 # Backend
 ## Source code
