@@ -13,7 +13,7 @@ Moreover, this enabled us to not rely on additional state management libraries, 
 
 The components that we implemented were designed to be reusable, meaning that they were written to be as generic as possible and thus, e.g. the filter components could be reused for other applications as well and not just within the context of filter airbnb listings.
 
-As for the styling, we mostly relied on Material-UI to build our visual components, and thus, only minor styling changes were needed, which we decided to do by using React's inline-styling. However, dedicated stylesheets were used where major style changes were needed.
+As for the styling, we mostly relied on Material-UI to build our visual components, and thus, only minor styling changes were needed. Nevertheless, we decided to use dedicated stylesheets and only relied on inline-styling to a minor degree, which benefits the readability of the code greatly.
 
 We decided to factor out major business-logic functions out of the components into dedicated services, to keep the components more readable, while greatly increasing the testability of these methods, since they are now implemented as reusable standalone functions.
 
