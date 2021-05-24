@@ -4,7 +4,8 @@
 
 # Frontend
 The documentation of the frontend source code was automatically generated using [JSDoc](https://github.com/jsdoc/jsdoc) and [better-docs](https://github.com/SoftwareBrothers/better-docs), an extension for JSDoc that enables various styling options.
-We chose JSDoc for its integrated IDE type support as well as for its clean and simple syntax. The extension better-docs was added to create a more visually appealing documentation.
+We chose JSDoc for its integrated IDE type support as well as for its clean and simple syntax. The extension better-docs was added to create a more visually appealing documentation, as well as getting access to options to document React Components.
+
 We decided to host the documentation using Github pages directly on the repository. 
 This is done in an automated fashion using Github Actions, where the docs are updated on every commit on the main branch and then hosted on the Github page.
 
