@@ -3,3 +3,12 @@ How the challenges and issues were addressed.
 GitHub Repo (fork) (GMaps)
 
 GitHub DocGen plugin fork for react components
+
+# GitHub Google Maps library fork
+To properly visualize the listing locations on a map, we decided on using [`google-map-react`](https://github.com/google-map-react/google-map-react). However, the library did not support all of the necessary features that we envisioned for the application. To be concrete, this means that it lacks the capability to display multiple different heat-map layers simultaneously.
+
+Hence, we decided to crate a fork of the library and implement the feature ourselves. The implementation per se was easily feasible. The problem started when we looked into how libraries which are not published [npm](https://www.npmjs.com/) packages, hence need to be pulled from a GitHub repository directly, could be integrated into our CI pipeline. 
+
+The main issue was that the library, since it is still in its raw source-code form, needs to be built somewhere along the way in the CI pipeline, otherwise it can not be utilized by the deployed application. We followed numerous guides and attempted numerous package scripts provided by npm and heroku (where we deploy our application), such as `npm postinstall`, `npm prebuild` and `heroku post-build` which could build the library once it was pulled from the GitHub repository. However, none of the aforementioned approached worked in our case, since the package was set up to not include the source code when being pulled, but only the built package.
+
+Ultimately, we decided to comply with that setup and simply upload the finished build files directly to the repository, meaning no special scripts needed to be used to get the library working. 
