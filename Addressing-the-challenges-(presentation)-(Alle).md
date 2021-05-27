@@ -1,7 +1,5 @@
 How the challenges and issues were addressed.
 
-GitHub DocGen plugin fork for react components
-
 # GitHub Google Maps library fork
 To properly visualize the listing locations on a map, we decided on using [`google-map-react`](https://github.com/google-map-react/google-map-react). However, the library did not support all of the necessary features that we envisioned for the application. To be concrete, this means that it lacks the capability to display multiple different heat-map layers simultaneously.
 
