@@ -2,4 +2,4 @@ In terms of versioning we agreed to simply create tags when the codebases were r
 
 Regular scrum meetings ensured that the frontend-team always knew which endpoints were ready to be used, and conversely, the backend-team was aware which to prioritise. Outside of those meetings, we made use of both instant-messaging services as well as the issue feature provided by GitHub to point out bugs, request changes and ask for different prioritisation.
 
-The tag we set for the release version is `BnBExplorer v1.0` for the backend and `BnBExplorer v1.0.1` in the frontend.
+The tag we set for the release version is `BnBExplorer v1.0` for both backend and frontend.
