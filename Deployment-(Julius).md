@@ -1,7 +1,7 @@
 # Local Environment
 The application follows a microservice oriented approach. The microservices consist of a frontend and backend application that both run in their dedicated, isolated docker container. Docker-compose is used to orchestrate the two containers and handles the following aspects:
 * Source code is shared between the host and the container through a mounted volume. This way, the developer uses an IDE of her/his choice to modify the source code on the host machine.
-* Network Port mapping / binding between the host and the docker container. This enables that both microservices, the frontend as well as the backend are available through a predefined port on the host machine. E.g. The frontend is bound to port 3000 and accessible on the host via (http://localhost:3000)[http://localhost:3000]
+* Network Port mapping / binding between the host and the docker container. This enables that both microservices, the frontend as well as the backend are available through a predefined port on the host machine. E.g. The frontend is bound to port 3000 and accessible on the host via [http://localhost:3000](http://localhost:3000)
 
 # Production Environment
 There exists a CI/CD pipeline for both the frontend / backend which both include the following steps:
