@@ -6,3 +6,6 @@ As of now, the data used in the application is provided by external services (Ka
 
 - Missing Features
 - Vacation planner
+
+# Expand to additional cities
+Given the presence of sufficiently rich datasets for other cities, the application could easily be extended to add support for various other large metropoles.
