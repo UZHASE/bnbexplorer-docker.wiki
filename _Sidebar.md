@@ -13,3 +13,4 @@
 11. [Challenges](https://github.com/UZHASE/bnbexplorer-docker/wiki/Addressing-the-challenges-(presentation)-(Alle))
 12. [Future Work](https://github.com/UZHASE/bnbexplorer-docker/wiki/Future-work-(presentation)-(Alle))
 13. [Local Development Environment](https://github.com/UZHASE/bnbexplorer-docker/wiki/Local-Development-Environment)
+14. [Mockups](https://github.com/UZHASE/bnbexplorer-docker/wiki/Mockups)
