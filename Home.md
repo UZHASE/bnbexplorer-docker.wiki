@@ -15,3 +15,5 @@ Check out the [App](http://bnbexplorer-frontend.herokuapp.com)
 10. [Challenges](https://github.com/UZHASE/bnbexplorer-docker/wiki/Addressing-the-challenges-(presentation)-(Alle))
 11. [Future Work](https://github.com/UZHASE/bnbexplorer-docker/wiki/Future-work-(presentation)-(Alle))
 12. [Local Development Environment](https://github.com/UZHASE/bnbexplorer-docker/wiki/Local-Development-Environment)
+
+14. [Mockups](https://github.com/UZHASE/bnbexplorer-docker/wiki/Mockups)
