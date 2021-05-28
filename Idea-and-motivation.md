@@ -1,3 +1,14 @@
+# Idea
+The goal was to create an application that works with the AirBnB dataset and provides the following basic functionalities:
+* Visualisation of listing locations in their respective context (meaning in New York City (NYC))
+* Filtering possibilities by various criteria to narrow down the group of shown listings
+
+The capabilities listed so far are purely a visualisation of the already present data set. Thus, to extend the scope further, additional functionalities were added:
+
+WIP
+
+
+# Initial Pitch
 The goal of our application on a high level is to help users select the ideal AirBnB stay given their needs, e.g. the best apartment within close proximity to the metro at a given price-point. The ability of the application to assist in the users' search for the perfect AirBnB apartment is based on two services that can either be used separately or, ideally, in tandem.
 
 The first service we aim to provide with our application is a filtered search, where users can control which criteria a given apartment must fulfil to show up in the search results. This service is very reminiscent of how the search functionality on the actual AirBnB website is structured.
