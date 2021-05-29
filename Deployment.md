@@ -9,7 +9,7 @@ There exists a CI/CD pipeline for both the frontend / backend which both include
 * Travis CI builds the project
 * Travis CI runs the automated tests
 * Test results are visible in GitHub Pull Request
-* Sonarcloud runs static code analysis
+* Sonarcloud runs static code analysis and decorates the Pull Request with an overview of the achieved code quality
 * On merge commit to main, Travis CI initiates deploy to Heroku
 
 To implement a CI/CD pipeline, we used GitHub as our starting point. Since we use it already for version control and due to its great support for various service integrations, our choice was easy. Since one of our team members was already experienced with Travis CI and it provides all the features we needed, Travis CI was chosen as the build server.
