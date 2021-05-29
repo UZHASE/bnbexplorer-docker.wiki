@@ -1,5 +1,3 @@
-The process applied to organized the work, scheduling the tasks, and assign the roles.
-
 For general project management and task scheduling, we applied an adapted version of the Scrum methodology.  
   
 ## GitHub Project Suite  
