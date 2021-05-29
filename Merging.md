@@ -1,5 +1,3 @@
-The process of merging pull requests.
-
 # Frontend
 Our git workflow included a ```main``` branch, a development ```dev``` branch, and for features or fixes we used additional branches, labelled ```features/...``` or ```fixes/...```.
 After an aforementioned fix or feature was done, a pull request was created to merge into ```dev```. In doing so, the CI pipeline would run and provide the necessary quality checks. This way the person assigned to review the pull request had a more informed basis on if the pull request would break the development branch, or if it contained bugs or code smells. After these checks ran, the pull request could be accepted, thus, merged into ```dev``` or additional changes could be requested, which would lead to further commits on the branch to merge, hence repeating the procedure.
